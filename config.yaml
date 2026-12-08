@@ -26,3 +26,6 @@ slides:
   - file: tacs-presentation.md
     title: TACS Presentation
     slug: tacs-presentation
+  - file: thesis-1.md
+    title: Thesis 1
+    slug: thesis-1
